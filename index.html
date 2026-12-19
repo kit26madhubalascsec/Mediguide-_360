@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MediGuide360 - Your Health. Our Priority.">
+  <title>MediGuide360 | Your Health. Our Priority.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="MediGuide360 home"><span class="brand-mark">+</span><span>MediGuide<span class="brand-360">360</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#health-id">Health ID</a><a href="#family">Family</a>
+      <a href="#booking">OPD Booking</a><a href="#reports">Reports</a><a href="#hospitals">Hospitals</a>
+    </nav>
+    <button class="nav-cta" data-go="booking">Book Appointment</button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR HEALTH, IN ONE PLACE</span>
+        <h1>Healthcare made <span>simpler</span> for everyone.</h1>
+        <p>Keep health information organised, explore hospital services, and manage appointments through one easy-to-use platform.</p>
+        <div class="hero-actions">
+          <button class="primary" data-go="booking">Book an Appointment</button>
+          <button class="secondary" data-go="health-id">Explore Features</button>
+        </div>
+        <p class="micro-note">College project prototype · Uses sample data only</p>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-top"><span class="live-dot"></span> MediGuide360 Dashboard <span class="sample-tag">DEMO</span></div>
+        <div class="welcome">Hello, Ravi 👋</div>
+        <div class="appointment-card"><small>UPCOMING APPOINTMENT</small><strong>ENT · Dr. Mehta</strong><span>Today, 11:30 AM · Token A-14</span></div>
+        <div class="mini-grid">
+          <div><b>＋</b><span>Health ID</span></div><div><b>♡</b><span>Family</span></div>
+          <div><b>▣</b><span>Reports</span></div><div><b>⌖</b><span>Find Hospital</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>12</strong><span>Prototype screens</span></div><div><strong>10+</strong><span>Core features</span></div><div><strong>9</strong><span>Language options shown</span></div><div><strong>1</strong><span>Connected experience</span></div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading"><span class="eyebrow">WHAT YOU CAN DO</span><h2>Everything you need, <span>in one place.</span></h2><p>Explore the main modules in the MediGuide360 prototype.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon blue">▣</div><h3>Personal Health ID</h3><p>A sample health profile with basic details, health summary and linked records.</p><button class="text-link" data-go="health-id">Explore Health ID →</button></article>
+        <article class="feature-card"><div class="feature-icon teal">♡</div><h3>Family Records</h3><p>View family member profiles and understand permission-based sharing.</p><button class="text-link" data-go="family">Explore Family →</button></article>
+        <article class="feature-card"><div class="feature-icon green">＋</div><h3>OPD Booking</h3><p>Choose a sample hospital, department, doctor and appointment slot.</p><button class="text-link" data-go="booking">Book a slot →</button></article>
+        <article class="feature-card"><div class="feature-icon purple">▤</div><h3>Medical Reports</h3><p>Browse sample report categories and view a sample doctor note.</p><button class="text-link" data-go="reports">View Reports →</button></article>
+        <article class="feature-card"><div class="feature-icon orange">⌖</div><h3>Hospital Finder</h3><p>Compare illustrative hospital facilities and scheme information.</p><button class="text-link" data-go="hospitals">Find Hospitals →</button></article>
+        <article class="feature-card"><div class="feature-icon pink">◉</div><h3>Voice Assistant</h3><p>Try a simple demo interaction and see the languages listed in the prototype.</p><button class="text-link" data-go="voice">Try Voice Demo →</button></article>
+      </div>
+    </section>
+
+    <section class="section tinted" id="health-id">
+      <div class="section-heading left"><span class="eyebrow">YOUR DIGITAL HEALTH PROFILE</span><h2>Personal Health ID</h2><p>A single place to organise basic health information in this demo.</p></div>
+      <div class="two-col">
+        <div class="profile-card">
+          <div class="avatar">RK</div><div><h3>Ravi Kumar</h3><p class="muted">Sample ID: MG360-001234</p></div><span class="status">DEMO PROFILE</span>
+          <div class="profile-details"><div><small>Date of birth</small><b>12 Jun 1990</b></div><div><small>Blood group</small><b>B+</b></div><div><small>ABHA status</small><b>Linked (sample)</b></div><div><small>Linked hospitals</small><b>3 (sample)</b></div></div>
+          <div class="health-summary"><b>Health summary (sample)</b><p>Allergies: Penicillin</p><p>Past surgery: Appendix, 2018</p><p>Conditions: None recorded</p></div>
+        </div>
+        <div class="info-list"><h3>Your health information, organised.</h3><p>Use this screen as a visual prototype of a personal health profile. Real health records and ABHA linking are not connected.</p><ul><li>Unique sample ID for the demo user</li><li>Basic details and health summary</li><li>Concept for linking multiple hospitals</li><li>Designed for easy access from a phone</li></ul><button class="primary" data-go="reports">View Medical Reports</button></div>
+      </div>
+    </section>
+
+    <section class="section" id="family">
+      <div class="section-heading"><span class="eyebrow">ONE FAMILY, SEPARATE PROFILES</span><h2>Family Health Records</h2><p>Sample family profiles with privacy as the default.</p></div>
+      <div class="family-grid" id="familyList">
+        <article class="family-card"><div class="avatar small">RK</div><div><b>Ravi Kumar</b><small>You · ID ending 1234</small></div><span>›</span></article>
+        <article class="family-card"><div class="avatar small coral">LD</div><div><b>Lakshmi Devi</b><small>Wife · ID ending 1235</small></div><span>›</span></article>
+        <article class="family-card"><div class="avatar small yellow">AN</div><div><b>Ananya</b><small>Daughter · ID ending 1236</small></div><span>›</span></article>
+        <article class="family-card"><div class="avatar small green">RJ</div><div><b>Rajan</b><small>Father · ID ending 1237</small></div><span>›</span></article>
+        <article class="family-card"><div class="avatar small purple">MN</div><div><b>Meena</b><small>Mother · ID ending 1238</small></div><span>›</span></article>
+      </div>
+      <button class="secondary" id="addFamily">＋ Add Family Member</button>
+      <p class="micro-note" id="familyMessage">Demo only: added profiles are not stored on a server.</p>
+    </section>
+
+    <section class="section tinted" id="booking">
+      <div class="section-heading"><span class="eyebrow">BOOK · GET TOKEN · PLAN AHEAD</span><h2>OPD Appointment Booking</h2><p>Make a sample booking and receive a demo token on this page.</p></div>
+      <div class="booking-layout">
+        <form class="booking-form" id="bookingForm">
+          <label>Hospital<select id="hospitalSelect"><option>City General Hospital</option><option>Apollo Care Hospital</option><option>Sri Rama Multispeciality</option></select></label>
+          <label>Department<select id="departmentSelect"><option>ENT</option><option>General Medicine</option><option>Eye</option><option>Orthopaedics</option><option>Cardiology</option></select></label>
+          <label>Doctor<select id="doctorSelect"><option>Dr. Mehta</option><option>Dr. Rao</option><option>Dr. Kumar</option></select></label>
+          <label>Date<input type="date" id="appointmentDate" required></label>
+          <label>Time slot<select id="timeSelect"><option>10:30 AM</option><option>11:00 AM</option><option>11:30 AM</option><option>12:30 PM</option><option>01:00 PM</option></select></label>
+          <button class="primary full" type="submit">Book Demo Appointment</button>
+        </form>
+        <div class="token-card" id="tokenCard"><span class="token-label">YOUR DEMO TOKEN</span><div class="token-number" id="tokenNumber">A-14</div><h3 id="tokenHospital">City General Hospital</h3><p id="tokenDetails">ENT · Dr. Mehta · 11:30 AM</p><div class="qr-placeholder">▦ ▦ ▦<br>▦ ▢ ▦<br>▦ ▦ ▦</div><p class="token-warning">Illustrative token only. No real appointment has been booked.</p></div>
+      </div>
+    </section>
+
+    <section class="section" id="navigation">
+      <div class="section-heading"><span class="eyebrow">INSIDE THE HOSPITAL</span><h2>Hospital Navigation</h2><p>A sample indoor wayfinding screen.</p></div>
+      <div class="navigation-card"><div class="map-illustration"><div class="map-room reception">Reception</div><div class="map-room lab">Lab</div><div class="map-room pharmacy">Pharmacy</div><div class="route-line"></div><div class="map-room xray">X-Ray</div><div class="map-room cafe">Cafe</div><div class="map-room ent">ENT 204</div><span class="you-pin">YOU</span></div><div class="info-list"><h3>ENT Department</h3><p>2nd Floor, Room 204</p><p class="route-instruction">↳ Turn right in 10 meters</p><p class="muted">The map is an illustrative layout, not a live hospital map or GPS route.</p></div></div>
+    </section>
+
+    <section class="section tinted" id="reports">
+      <div class="section-heading"><span class="eyebrow">YOUR REPORTS, IN ONE PLACE</span><h2>Scan & Report Access</h2><p>Switch between sample report categories.</p></div>
+      <div class="report-layout"><div class="report-tabs"><button class="tab active" data-report="X-Ray">X-Ray</button><button class="tab" data-report="MRI">MRI</button><button class="tab" data-report="CT">CT</button><button class="tab" data-report="Lab">Lab</button></div><div class="report-paper"><span class="report-icon">▤</span><span class="sample-tag">SAMPLE REPORT</span><h3 id="reportTitle">Chest X-Ray</h3><p id="reportDate">12 Apr 2025</p><div class="report-line"></div><b>Doctor note</b><p id="reportNote">No abnormality detected. (Sample text)</p><button class="secondary" id="shareReport">Share Demo Summary</button><p class="micro-note" id="shareMessage">No real medical report is stored or shared.</p></div></div>
+    </section>
+
+    <section class="section" id="insurance">
+      <div class="section-heading"><span class="eyebrow">STAY COVERED, STAY ON TRACK</span><h2>Insurance & Follow-up</h2><p>Illustrative policy and reminder cards from the prototype.</p></div>
+      <div class="insurance-grid"><div class="policy-card"><span class="sample-tag">SAMPLE POLICY</span><h3>Star Health</h3><p>Policy No: 1234567890</p><p>Coverage: ₹5,00,000</p><p>Valid till: 31-12-2035</p></div><div class="coverage-card"><h3>Coverage overview</h3><p>In-patient <b class="covered">Covered (sample)</b></p><p>Out-patient <b class="covered">Covered (sample)</b></p><p>Pharmacy <b class="covered">Covered (sample)</b></p><p>Maternity <b class="not-covered">Not covered (sample)</b></p></div><div class="coverage-card"><h3>Reminders</h3><p>Medicine reminder <b>8:00 AM daily</b></p><p>Follow-up <b>28 Nov · 11:00 AM</b></p><p>Vaccination alert <b>Dec 2026</b></p></div></div>
+    </section>
+
+    <section class="section tinted" id="voice">
+      <div class="section-heading"><span class="eyebrow">TALK · GET HELP · IN YOUR LANGUAGE</span><h2>Multilingual Voice Assistant</h2><p>Voice assistant concept screen with a simple text-based demo.</p></div>
+      <div class="voice-card"><div class="chat-window" id="chatWindow"><div class="bot-message">Vanakkam! How can I help?</div><div class="user-message">I need to see a doctor.</div><div class="bot-message">Which department? ENT, Eye, General?</div></div><div class="voice-controls"><label for="voiceInput">Type a message to try the demo</label><div class="input-row"><input id="voiceInput" placeholder="Example: I need an ENT doctor"><button class="primary" id="sendVoice">Send</button></div><div class="language-list"><span>Tamil</span><span>Hindi</span><span>Telugu</span><span>Bengali</span><span>Marathi</span><span>Kannada</span><span>Malayalam</span><span>Gujarati</span><span>Odia</span><span>Punjabi</span></div><p class="micro-note">This is a text demo. Speech recognition and AI services are not connected.</p></div></div>
+    </section>
+
+    <section class="section" id="accessibility">
+      <div class="section-heading"><span class="eyebrow">SIMPLE & ACCESSIBLE</span><h2>Easy Mode</h2><p>Large, clear actions designed to make the prototype easier to explore.</p></div>
+      <div class="easy-grid"><button data-go="booking"><span>＋</span>Book Doctor</button><button data-go="reports"><span>▤</span>My Reports</button><button data-go="hospitals"><span>⌖</span>Find Room</button><button data-go="voice"><span>◉</span>Speak Help</button></div>
+    </section>
+
+    <section class="section tinted" id="privacy">
+      <div class="section-heading"><span class="eyebrow">YOUR DATA, YOUR CONTROL</span><h2>Privacy & Security</h2><p>UI concept for privacy controls. No real personal data is processed.</p></div>
+      <div class="privacy-card"><label><span><b>Biometric login</b><small>Concept setting</small></span><input type="checkbox" checked></label><label><span><b>Share reports with hospitals</b><small>Consent-based access concept</small></span><input type="checkbox"></label><label><span><b>Family can view my records</b><small>Permission setting concept</small></span><input type="checkbox"></label><label><span><b>Emergency access</b><small>Emergency access concept</small></span><input type="checkbox" checked></label><div class="privacy-note">🔒 Security controls shown here are visual examples only. Encryption, authentication and access logs are not implemented.</div></div>
+    </section>
+
+    <section class="section" id="cost">
+      <div class="section-heading"><span class="eyebrow">KNOW THE COST BEFORE YOU DECIDE</span><h2>Surgery Cost & Government Schemes</h2><p>Illustrative estimate breakdown from the prototype PDF.</p></div>
+      <div class="cost-layout"><div class="cost-card"><span class="sample-tag">ILLUSTRATIVE ESTIMATE</span><h3>Knee Replacement</h3><div class="estimate">₹1,20,000 – ₹2,50,000</div><p>Surgeon fee <b>₹30,000</b></p><p>OT & room charges <b>₹25,000</b></p><p>Implant <b>₹60,000</b></p><p>Medicines & tests <b>₹20,000</b></p><p>3-day ward stay <b>₹15,000</b></p></div><div class="scheme-card"><h3>Government schemes & insurance</h3><p><b>Ayushman Bharat (PM-JAY)</b><span class="status">Check eligibility</span></p><p><b>CMCHIS (Tamil Nadu)</b><span class="status">Check eligibility</span></p><p><b>Insurance policy</b><span class="status">Verify coverage</span></p><p class="micro-note">Costs, limits and eligibility are not verified. Confirm directly with the hospital or scheme office.</p></div></div>
+    </section>
+
+    <section class="section tinted" id="hospitals">
+      <div class="section-heading"><span class="eyebrow">RIGHT HOSPITAL, RIGHT EQUIPMENT</span><h2>Find Hospital by Facilities</h2><p>Compare illustrative hospitals by facility and scheme tie-up.</p></div>
+      <div class="filter-row"><label>Facility filter<select id="facilityFilter"><option value="all">All facilities</option><option value="MRI">MRI</option><option value="ICU">ICU</option><option value="Ortho OT">Ortho OT</option><option value="Robotic OT">Robotic OT</option></select></label><label>Scheme filter<select id="schemeFilter"><option value="all">All hospitals</option><option value="yes">Govt scheme tie-up</option><option value="no">No govt tie-up</option></select></label></div>
+      <div class="hospital-grid" id="hospitalGrid">
+        <article class="hospital-card" data-facilities="MRI,ICU,Ortho OT" data-scheme="yes"><span class="hospital-type">Government · Sample</span><h3>City General Hospital</h3><p>4.2 km · PM-JAY tie-up (sample)</p><div class="facility-tags"><span>MRI</span><span>ICU · 6 free</span><span>Ortho OT</span></div><button class="text-link hospital-detail" data-name="City General Hospital">View facilities →</button></article>
+        <article class="hospital-card" data-facilities="MRI,ICU,Robotic OT" data-scheme="yes"><span class="hospital-type">Private · Sample</span><h3>Apollo Care Hospital</h3><p>7.8 km · PM-JAY tie-up (sample)</p><div class="facility-tags"><span>MRI</span><span>ICU · 2 free</span><span>Robotic OT</span></div><button class="text-link hospital-detail" data-name="Apollo Care Hospital">View facilities →</button></article>
+        <article class="hospital-card" data-facilities="MRI,Ortho OT" data-scheme="no"><span class="hospital-type">Private · Sample</span><h3>Sri Rama Multispeciality</h3><p>3.1 km · No govt tie-up (sample)</p><div class="facility-tags"><span>MRI</span><span>Ortho OT</span></div><button class="text-link hospital-detail" data-name="Sri Rama Multispeciality">View facilities →</button></article>
+      </div>
+      <p class="micro-note" id="hospitalMessage">Hospital names, distances and availability are illustrative sample data, not live listings.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">+</span><span>MediGuide360</span></a><p>Your Health. Our Priority.</p><p class="footer-small">College project prototype · Sample data only · Not for medical decisions</p><a href="#home">Back to top ↑</a></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
